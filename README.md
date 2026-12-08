@@ -27,4 +27,4 @@ All of these items are smeltable in the normal Furnace in vanilla. This Data Pac
 
 For Minecraft versions 1.14.x up to 26.2, use the original [Blasting Plus](https://modrinth.com/datapack/blasting-plus).
 
-If you'd like a smoker counterpart, try greenclaw's [Smoking Plus](https://modrinth.com/datapack/smoking-plus)!
+If you'd like a smoker counterpart, try greenclaw's [Smoking Plus](https://modrinth.com/datapack/smoking-plus) for Minecraft versions 1.14.x up to 26.2, or try [Smoking Plus Continued](https://modrinth.com/datapack/smoking-plus-continued) for Minecraft versions 26.3+.
