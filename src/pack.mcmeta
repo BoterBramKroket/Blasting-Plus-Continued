@@ -1,8 +1,8 @@
 {
 	"pack":
 	{
-		"description": "Blasting Plus Continued. Original made by greenclawer.",
+		"description": "Smelt more blocks and items using the Blast Furnace.",
       		"min_format": [121, 0],
-      		"max_format": [121, 0]
+      		"max_format": [129, 0]
 	}
 }
